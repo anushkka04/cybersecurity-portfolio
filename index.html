@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d17">
+  <meta name="description" content="Cybersecurity project hub documenting practical security work, research and hands-on learning.">
+  <title>Cybersecurity Lab | Anushka Jadhav</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Home"><span class="brand-mark">AJ</span><span>SECURITY<span class="muted">.LAB</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#competitions">Competitions</a>
+        <a href="#learning">Practical learning</a><a href="#certifications">Certifications</a><a href="#contact" class="nav-contact">Contact ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="hero-grid container">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="pulse"></span> CYBERSECURITY • RESEARCH • PRACTICAL SECURITY</div>
+          <p class="hero-kicker">A personal security lab by</p>
+          <h1>Anushka<br><span>Jadhav.</span></h1>
+          <p class="hero-lede">Exploring how systems fail, how threats evolve, and how security can be made stronger.</p>
+          <p class="hero-description">I’m a cybersecurity postgraduate with an interest in network security, vulnerability assessment and the practical application of security research. This is where I document the work behind the learning.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore projects <span>↘</span></a>
+            <a class="button button-quiet" href="#contact">Get in touch <span>↗</span></a>
+          </div>
+          <div class="social-row">
+            <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-URL/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <span class="availability"><i></i> Open to opportunities</span>
+          </div>
+        </div>
+        <div class="hero-visual reveal" aria-label="Decorative cybersecurity network illustration">
+          <div class="visual-top"><span>LAB / OVERVIEW</span><span class="live-dot">● ONLINE</span></div>
+          <div class="orbital">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+            <div class="orbit-core"><div class="core-shield">⌑</div><small>SECURITY<br>RESEARCH</small></div>
+            <span class="node node-a">NET</span><span class="node node-b">ML</span><span class="node node-c">IoT</span><span class="node node-d">WEB</span>
+          </div>
+          <div class="terminal">
+            <div class="terminal-head"><span></span><span></span><span></span><small>lab-status.sh</small></div>
+            <div class="terminal-body">
+              <p><b>$</b> focus --current</p><p class="terminal-green">network-security</p>
+              <p><b>$</b> interests --list</p><p class="terminal-muted">vulnerability-analysis</p><p class="terminal-muted">explainable-ml</p><p class="terminal-muted">threat-detection</p>
+              <p><b>$</b> <span class="cursor">_</span></p>
+            </div>
+          </div>
+          <div class="visual-caption"><span>01 / 07</span><span>LEARN · TEST · DOCUMENT</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>CAMBRIDGE, UK</span></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container two-column">
+        <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT THE LAB</p><h2>Curiosity is the<br><span>starting point.</span></h2></div>
+        <div class="about-copy reveal">
+          <p class="large-copy">I’m interested in understanding security beyond the theory: investigating weaknesses, interpreting evidence and learning how defensive technologies work in real environments.</p>
+          <p>My learning spans network and system security, penetration testing methodologies, threat detection and emerging areas such as adversarial machine learning. I enjoy breaking complex topics into clear technical findings and documenting what I learn so that the work can be reviewed, repeated and improved.</p>
+          <p>This portfolio is a working record of that process. It brings together academic projects, practical exercises and research interests—with evidence added as each piece of work develops.</p>
+          <div class="interest-tags"><span>Network security</span><span>Vulnerability assessment</span><span>Threat detection</span><span>Explainable AI</span><span>IoT security</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-top reveal"><div><p class="eyebrow">02 / SELECTED WORK</p><h2>Projects & <span>investigations.</span></h2></div><p class="section-intro">The centre of this portfolio: a closer look at the questions, methods, tools and outcomes behind my cybersecurity work.</p></div>
+        <div class="project-toolbar reveal"><span id="projectCount">06 PROJECT ENTRIES</span><span>SELECT A PROJECT TO EXPLORE ↗</span></div>
+        <div class="project-grid" id="projectGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section competitions-section" id="competitions">
+      <div class="container">
+        <div class="section-top reveal"><div><p class="eyebrow">03 / TEST YOURSELF</p><h2>Competitions & <span>CTFs.</span></h2></div><p class="section-intro">A place for challenge-based learning, team events and competitive security exercises.</p></div>
+        <div class="empty-panel reveal"><div class="empty-icon">✳</div><div><h3>Competition records coming soon</h3><p>No verified CTF, hackathon or competition results have been provided yet. Add each event here with its actual placement, challenge areas and evidence.</p><span class="placeholder-label">PLACEHOLDER — ADD VERIFIED EVENTS</span></div></div>
+      </div>
+    </section>
+
+    <section class="section learning-section" id="learning">
+      <div class="container">
+        <div class="section-top reveal"><div><p class="eyebrow">04 / HANDS-ON DEVELOPMENT</p><h2>Practical <span>learning.</span></h2></div><p class="section-intro">Hands-on rooms, labs and guided exercises are learning activity—not professional certifications.</p></div>
+        <div class="learning-grid">
+          <article class="learning-card reveal"><div class="card-icon">⌘</div><p class="card-label">HANDS-ON PLATFORM</p><h3>TryHackMe</h3><p>Use this space to show completed rooms, pathways and the security concepts practised. Add your public profile once available.</p><div class="metric-row"><div><strong>—</strong><small>Rooms completed</small></div><div><strong>—</strong><small>Learning paths</small></div></div><a class="text-link" href="https://tryhackme.com/" target="_blank" rel="noreferrer">Add your TryHackMe profile ↗</a></article>
+          <article class="learning-card reveal"><div class="card-icon">⌁</div><p class="card-label">OTHER PRACTICAL WORK</p><h3>Labs & exercises</h3><p>Networking, Windows system resources, security monitoring, vulnerability analysis and lab-based investigation.</p><div class="tag-list"><span>Networking</span><span>Windows</span><span>Monitoring</span><span>Vulnerability analysis</span></div><a class="text-link" href="#projects">View related project entries ↗</a></article>
+        </div>
+        <p class="note-line">Progress counts and profile links are intentionally left blank until you add verified details.</p>
+      </div>
+    </section>
+
+    <section class="section certifications-section" id="certifications">
+      <div class="container">
+        <div class="section-top reveal"><div><p class="eyebrow">05 / FORMAL LEARNING</p><h2>Certifications & <span>training.</span></h2></div><p class="section-intro">A concise record of formal credentials, kept separate from practical labs and coursework.</p></div>
+        <div class="credential-list">
+          <article class="credential reveal"><div class="credential-symbol">CC</div><div class="credential-main"><span class="credential-type">NETWORKING CREDENTIAL</span><h3>CCNA</h3><p>Networking foundations relevant to understanding network infrastructure, connectivity and security.</p><small>Issuer / date / credential ID: add verified details</small></div><a class="text-link placeholder-link" href="#contact">Add certificate link ↗</a></article>
+          <article class="credential reveal"><div class="credential-symbol">CS</div><div class="credential-main"><span class="credential-type">ADDITIONAL CISCO TRAINING</span><h3>Cisco certificates</h3><p>Add the exact certificate titles and the topics covered. This entry is not a substitute for naming each credential.</p><small>Exact certificate names and dates required</small></div><span class="placeholder-label">DETAILS NEEDED</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section community-section" id="community">
+      <div class="container two-column">
+        <div class="section-heading reveal"><p class="eyebrow">06 / BEYOND THE PROJECTS</p><h2>Achievements &<br><span>community.</span></h2></div>
+        <div class="about-copy reveal"><p class="large-copy">Good security grows through sharing knowledge, asking better questions and learning with others.</p><p>This section is reserved for verified contributions such as volunteering, mentoring, talks, awards, student society activity or community support. No achievements have been assumed or invented.</p><div class="empty-inline"><span>＋</span><div><b>Add a contribution</b><small>Describe what you did, who benefited and the impact.</small></div></div></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-panel reveal">
+        <div><p class="eyebrow">07 / CONTACT</p><h2>Let’s talk <span>security.</span></h2><p>Interested in cybersecurity projects, graduate opportunities or exchanging ideas? Get in touch.</p></div>
+        <div class="contact-links"><a href="mailto:YOUR-EMAIL@example.com" class="contact-link"><span>Email</span><b>YOUR-EMAIL@example.com ↗</b></a><a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noreferrer" class="contact-link"><span>GitHub</span><b>github.com/YOUR-GITHUB-USERNAME ↗</b></a><a href="https://www.linkedin.com/in/YOUR-LINKEDIN-URL/" target="_blank" rel="noreferrer" class="contact-link"><span>LinkedIn</span><b>View professional profile ↗</b></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">AJ</span><span>SECURITY<span class="muted">.LAB</span></span></a><span>Built to document the work. Updated as the work grows.</span><span>© <span id="year"></span> Anushka Jadhav</span></div></footer>
+
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <article class="modal-panel">
+      <button class="modal-close" id="modalClose" aria-label="Close project details">×</button>
+      <div id="modalContent"></div>
+    </article>
+  </div>
+</body>
+</html>
